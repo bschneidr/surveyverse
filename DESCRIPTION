@@ -25,3 +25,5 @@ Imports:
 Suggests: 
     spelling
 Language: en-US
+URL: https://github.com/bschneidr/surveyverse
+BugReports: https://github.com/bschneidr/surveyverse/issues
