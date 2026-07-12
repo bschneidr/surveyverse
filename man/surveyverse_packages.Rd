@@ -11,6 +11,9 @@ surveyverse_packages(include_self = TRUE, core_only = TRUE)
 
 \item{core_only}{Whether to include only the core packages}
 }
+\value{
+A character vector of package names
+}
 \description{
 List all packages in the surveyverse
 }

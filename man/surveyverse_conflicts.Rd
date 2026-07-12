@@ -10,6 +10,10 @@ surveyverse_conflicts(only = NULL)
 \item{only}{Optionally restrict to conflicts with a specific character
 vector of package names.}
 }
+\value{
+An object of class \code{surveyverse_conflicts}, listing specific conflicts
+between surveyverse packages and other packages.
+}
 \description{
 Lists all conflicts between surveyverse packages and other packages that
 you have loaded. Conflicts are only reported for functions; identical

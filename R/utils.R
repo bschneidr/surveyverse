@@ -14,6 +14,7 @@ inform_startup <- function(msg, ...) {
 #' @param include_self Include surveyverse in the list?
 #' @param core_only Whether to include only the core packages
 #' @export
+#' @return A character vector of package names
 #' @examples
 #' surveyverse_packages()
 surveyverse_packages <- function(include_self = TRUE, core_only = TRUE) {

@@ -9,6 +9,8 @@
 #'
 #' @param only Optionally restrict to conflicts with a specific character
 #'   vector of package names.
+#' @return An object of class `surveyverse_conflicts`, listing specific conflicts
+#' between surveyverse packages and other packages.
 #' @export
 #' @examples
 #' surveyverse_conflicts()
