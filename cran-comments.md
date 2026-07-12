@@ -1,3 +1,7 @@
+## Notes
+
+* This resubmission incorporates the update suggested by Uwe: the LICENSE file has been removed and the DESCRIPTION file updated accordingly.
+
 ## R CMD check results
 
 0 errors | 0 warnings | 1 note
@@ -7,3 +11,4 @@
 
 ## Downstream dependencies
 There are currently no downstream dependencies for this package.
+
