@@ -4,10 +4,12 @@
 \alias{surveyverse_packages}
 \title{List all packages in the surveyverse}
 \usage{
-surveyverse_packages(include_self = TRUE)
+surveyverse_packages(include_self = TRUE, core_only = TRUE)
 }
 \arguments{
 \item{include_self}{Include surveyverse in the list?}
+
+\item{core_only}{Whether to include only the core packages}
 }
 \description{
 List all packages in the surveyverse

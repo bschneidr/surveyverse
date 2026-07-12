@@ -12,6 +12,8 @@
 
   conflicts <- surveyverse_conflicts()
   inform_startup(surveyverse_conflict_message(conflicts))
+
+  inform_startup(surveyverse_citation_message())
 }
 
 is_attached <- function(x) {

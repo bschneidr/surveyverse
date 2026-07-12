@@ -12,15 +12,19 @@ inform_startup <- function(msg, ...) {
 #' List all packages in the surveyverse
 #'
 #' @param include_self Include surveyverse in the list?
+#' @param core_only Whether to include only the core packages
 #' @export
 #' @examples
 #' surveyverse_packages()
-surveyverse_packages <- function(include_self = TRUE) {
+surveyverse_packages <- function(include_self = TRUE, core_only = TRUE) {
   raw <- utils::packageDescription("surveyverse")$Imports
   imports <- strsplit(raw, ",")[[1]]
   parsed <- gsub("^\\s+|\\s+$", "", imports)
   names <- vapply(strsplit(parsed, "\\s+"), "[[", 1, FUN.VALUE = character(1))
-
+  names <- setdiff(names, c("cli", "rlang", "stats"))
+  if (core_only) {
+    names <- core
+  }
   if (include_self) {
     names <- c(names, "surveyverse")
   }

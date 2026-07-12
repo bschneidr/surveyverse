@@ -55,6 +55,14 @@ surveyverse_attach_message <- function(to_load) {
   paste0(header, "\n", paste(info, collapse = "\n"))
 }
 
+surveyverse_citation_message <- function() {
+  citation_tip <- paste0(
+    cli::col_cyan(cli::symbol$info), " ",
+    "Please cite specific packages rather than surveyverse; see `citation('surveyverse')`"
+  )
+  citation_tip
+}
+
 package_version_h <- function(pkg) {
   highlight_version(utils::packageVersion(pkg))
 }
@@ -71,3 +79,4 @@ highlight_version <- function(x) {
   pieces <- lapply(pieces, function(x) ifelse(is_dev(x), cli::col_red(x), x))
   vapply(pieces, paste, collapse = ".", FUN.VALUE = character(1))
 }
+

@@ -3,3 +3,4 @@
 S3method(print,surveyverse_conflicts)
 export(surveyverse_conflicts)
 export(surveyverse_packages)
+importFrom(stats,setNames)
