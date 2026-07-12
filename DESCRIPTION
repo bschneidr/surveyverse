@@ -17,4 +17,6 @@ Imports:
     rlang,
     survey,
     srvyr,
-    svrep
+    svrep,
+    svyVGAM,
+    svylme
