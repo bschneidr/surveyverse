@@ -1,6 +1,6 @@
 Package: surveyverse
 Title: Easily Install and Load Survey Analysis Packages
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Ben", "Schneider", , "benjamin.julius.schneider@gmail.com", role = c("aut", "cre", "cph")),
     person("Hadley", "Wickham", role = "ctb", comment = "Vendored code from the tidyverse package is used in surveyverse")
