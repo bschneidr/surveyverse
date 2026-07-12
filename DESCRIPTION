@@ -3,7 +3,7 @@ Title: Easily Install and Load Survey Analysis Packages
 Version: 0.1.0
 Authors@R: c(
     person("Ben", "Schneider", , "benjamin.julius.schneider@gmail.com", role = c("aut", "cre")),
-    person("Hadley", "Wickham", role = "ctb", comment = "Vendored code from the 'tidyverse' package is used in surveyverse")
+    person("Hadley", "Wickham", role = "ctb", comment = "Vendored code from the tidyverse package is used in surveyverse")
   )
 Description: Makes it easy to install and load a collection of packages for survey analysis
     that build upon the foundational 'survey' package of Lumley (2004) <doi:10.18637/jss.v009.i08>.

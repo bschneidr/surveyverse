@@ -18,7 +18,7 @@ Authors:
 
 Other contributors:
 \itemize{
-  \item Hadley Wickham (Vendored code from the 'tidyverse' package is used in surveyverse) [contributor]
+  \item Hadley Wickham (Vendored code from the tidyverse package is used in surveyverse) [contributor]
 }
 
 }
