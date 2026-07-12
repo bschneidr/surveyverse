@@ -39,7 +39,6 @@ Calling `library(surveyverse)` will load the core set of packages in the
 
 ``` r
 library(surveyverse)
-
 #> ── Attaching core surveyverse packages ──────────────────── surveyverse 0.1.0 ──
 #> ✔ survey 4.5       ✔ svrep  0.9.1
 #> ✔ srvyr  1.3.1     
