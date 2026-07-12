@@ -4,3 +4,4 @@
 ^README\.Rmd$
 ^\.quarto
 ^cran-comments\.md$
+^CRAN-SUBMISSION$
