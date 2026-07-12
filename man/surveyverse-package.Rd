@@ -9,11 +9,11 @@
 Makes it easy to install and load a collection of packages for survey analysis that build upon the foundational 'survey' package of Lumley (2004) \doi{10.18637/jss.v009.i08}. Schneider (2025) \url{https://isi-iass.org/home/wp-content/uploads/Survey_Statistician_2025_January_N91_06.pdf} describes the three core packages in this collection.
 }
 \author{
-\strong{Maintainer}: Ben Schneider \email{benjamin.julius.schneider@gmail.com}
+\strong{Maintainer}: Ben Schneider \email{benjamin.julius.schneider@gmail.com} [copyright holder]
 
 Authors:
 \itemize{
-  \item Ben Schneider \email{benjamin.julius.schneider@gmail.com}
+  \item Ben Schneider \email{benjamin.julius.schneider@gmail.com} [copyright holder]
 }
 
 Other contributors:
