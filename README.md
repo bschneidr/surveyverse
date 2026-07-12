@@ -52,3 +52,6 @@ library(surveyverse)
 
 Loading the package in this way will display any namespace conflicts
 with other packages that are currently loaded.
+
+The set of packages in the collection can be viewed by calling
+`surveyverse_packages()`.
