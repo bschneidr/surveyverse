@@ -45,4 +45,10 @@ library(surveyverse)
 
 Loading the package in this way will display any namespace conflicts with other packages that are currently loaded.
 
-The set of packages in the collection can be viewed by calling `surveyverse_packages()`.
+The set of packages in the collection can be viewed by calling `surveyverse_packages()`. The following non-core packages are installed with surveyverse but are not loaded:
+
+- svylme: For fitting linear mixed-effects models to complex survey data
+
+- svyVGAM: For fitting vector generalised linear models, i.e., models supported by the VGAM package
+
+The full list of core and non-core packages can be viewed by calling `surveyverse_packages(core_only = FALSE)`.
