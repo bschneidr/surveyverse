@@ -1,0 +1,20 @@
+Package: surveyverse
+Title: Easily Install and Load Survey Analysis Packages
+Version: 0.0.0.9000
+Authors@R: 
+    person("Ben", "Schneider", , "benjamin.julius.schneider@gmail.com", role = c("aut", "cre"))
+Description: The surveyverse is a collection of packages for survey analysis
+    that build upon the foundational 'survey' package of Lumley (2004) <doi:10.18637/jss.v009.i08>.
+    This package makes it easy to install and load them all in a single command. 
+    Schneider (2025) <https://isi-iass.org/home/wp-content/uploads/Survey_Statistician_2025_January_N91_06.pdf>
+    describes the three core packages in this collection.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports:
+    cli,
+    rlang,
+    survey,
+    srvyr,
+    svrep
